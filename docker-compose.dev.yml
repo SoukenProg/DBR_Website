@@ -15,3 +15,4 @@ services:
       - .:/app
       - /app/node_modules
     command: sh -c "pnpm install --frozen-lockfile && pnpm dev"
+
